@@ -25,7 +25,7 @@ spec:
               memory: "32Mi"
 
             limits:
-              memory: "256Mi"
+              memory: "64Mi"
 
           command:
             - stress

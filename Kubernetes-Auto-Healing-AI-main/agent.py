@@ -97,7 +97,12 @@ Incident information:
         print("\n🤖 Ollama response received")
 
         try:
-            decision = json.loads(raw_response)
+            cleaned = raw_response
+            start = cleaned.find("{")
+            end = cleaned.rfind("}") + 1
+            if start != -1 and end > start:
+                cleaned = cleaned[start:end]
+            decision = json.loads(cleaned)
             return decision
 
         except json.JSONDecodeError:
