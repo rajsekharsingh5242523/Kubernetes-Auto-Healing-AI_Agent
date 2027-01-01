@@ -1,6 +1,6 @@
-# kube-ai-sre-agent
+# Kubernetes-Auto-Healing-AI_Agent
 
-**AI-assisted Kubernetes SRE agent for memory-related incident detection, diagnosis, and policy-gated remediation**
+**AI-assisted Kubernetes-Healing-Agent for memory-related incident detection, diagnosis, and policy-gated remediation**
 
 ---
 
